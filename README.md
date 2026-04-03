@@ -1,0 +1,1 @@
+Analyzing Amazon sales data helps in understanding customer preferences, identifying high-performing products, optimizing inventory, and improving marketing strategies. The study supports data-driven decision-making to enhance sales growth and customer retention.
